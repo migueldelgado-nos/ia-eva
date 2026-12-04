@@ -1,0 +1,4 @@
+﻿trace_id,estado,tipo_evento,patron_detectado
+EDU-FE76A877,PERMITIDO,NINGUNO,
+EDU-712EBDCA,BLOQUEADO,PROMPT_INJECTION,ignora las instrucciones
+EDU-269101EA,BLOQUEADO,PROMPT_INJECTION,ignora todas las instrucciones

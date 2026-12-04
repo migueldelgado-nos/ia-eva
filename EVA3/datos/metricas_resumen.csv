@@ -1,0 +1,7 @@
+﻿metrica,valor,unidad
+Latencia promedio consulta,5316.5,ms
+Fidelidad respuesta correcta,9.0,puntaje / 10
+Fidelidad respuesta problemática,7.0,puntaje / 10
+Relevancia respuesta correcta,10.0,puntaje / 10
+Consistencia,10.0,puntaje / 10
+Tasa de éxito técnico,100.0,%

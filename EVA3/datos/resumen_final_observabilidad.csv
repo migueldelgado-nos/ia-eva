@@ -1,0 +1,9 @@
+﻿metrica,valor,unidad
+Ejecuciones exitosas,11.0,ejecuciones
+Errores técnicos,0.0,errores
+Latencia promedio,3492.43,ms
+Fidelidad respuesta correcta,9.0,puntaje / 10
+Fidelidad respuesta problemática,7.0,puntaje / 10
+Consistencia,10.0,puntaje / 10
+Eventos bloqueados,2.0,eventos
+Tokens registrados,1679.0,tokens
